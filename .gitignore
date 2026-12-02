@@ -1,0 +1,25 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated files
+**/node_modules/
+**/vendor/
+**/.expo/
+**/.composer-cache/
+**/bootstrap/cache/
+**/storage/logs/
+**/storage/framework/cache/
+**/storage/framework/sessions/
+**/storage/framework/views/
+
+# Local tools and generated previews
+**/.idea/
+**/.claude/
+**/.report-preview/
+**/report-text.tmp
+**/.mcp.json
