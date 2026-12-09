@@ -67,7 +67,7 @@ export function ManagementDashboard({ role, description }: ManagementDashboardPr
           <Text style={styles.stationsArrow}>→</Text>
         </Pressable>
 
-        <Pressable accessibilityRole="button" onPress={() => router.push('/payment-transactions')} style={styles.paymentsButton}>
+        <Pressable accessibilityRole="button" onPress={() => router.push('/payments')} style={styles.paymentsButton}>
           <View>
             <Text style={styles.paymentsButtonTitle}>Open Payment System</Text>
             <Text style={styles.paymentsButtonDetail}>Transactions, refunds, history and revenue</Text>
@@ -170,3 +170,4 @@ const styles = StyleSheet.create({
   nextDescription: { color: '#D0DED5', fontSize: 12, lineHeight: 18, marginTop: 5 },
   sessionsLink: { color: '#A9D9BC', fontSize: 12, fontWeight: '700', marginTop: 13 },
 });
+
