@@ -50,8 +50,7 @@ If Laravel reports that it is using SQLite or cannot find `database.sqlite`, che
 Add your Stripe **test-mode** credentials to `EVChargingBackend/.env`:
 
 ```dotenv
-STRIPE_KEY=pk_test_your_publishable_key
-STRIPE_SECRET=sk_test_your_secret_key
+STRIPE_SECRET_KEY=sk_test_your_actual_test_secret_key
 STRIPE_WEBHOOK_SECRET=whsec_value_from_stripe_listen
 ```
 
@@ -131,4 +130,5 @@ For normal app screens, the backend and Expo must be running. ngrok and the Stri
 - **ngrok URL changed:** update `EXPO_PUBLIC_API_URL` in `EVChargingApp/.env.local`, then restart Expo.
 
 DLM readings and BESS readings/control requests are software prototype records entered in the app. They do not read or control physical charger or battery hardware.
+
 
